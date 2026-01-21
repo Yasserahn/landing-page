@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <!-- For social icons -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .cta-button:hover {
+            background-color: #218838;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .feature {
+            background-color: white;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 30%;
+            min-width: 250px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .social-links {
+            margin-top: 10px;
+        }
+        .social-links a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 1.5em;
+        }
+        .social-links a:hover {
+            color: #007bff;
+        }
+        @media (max-width: 768px) {
+            .features {
+                flex-direction: column;
+            }
+            .feature {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Music -->
+    <audio autoplay loop volume="0.2">
+        <source src="your-music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <header>
+        <h1>Welcome to MR</h1>
+        <p>Discover the future of [Your MR Product/Service]. Innovative, reliable, and designed for you.</p>
+        <a href="#contact" class="cta-button">Get Started</a>
+    </header>
+    
+    <section id="features">
+        <h2>Why Choose MR?</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>Innovation</h3>
+                <p>Cutting-edge technology that pushes boundaries.</p>
+            </div>
+            <div class="feature">
+                <h3>Reliability</h3>
+                <p>Trusted solutions you can count on every day.</p>
+            </div>
+            <div class="feature">
+                <h3>Customization</h3>
+                <p>Tailored to fit your unique needs.</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 MR. All rights reserved. <a href="#contact" style="color: #007bff;">Contact Us</a></p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/your-username" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/your-username" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.tiktok.com/@your-username" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.roblox.com/users/profile?username=your-username" target="_blank"><i class="fas fa-gamepad"></i></a> <!-- Using a generic game icon for Roblox -->
+        </div>
+    </footer>
+    
+    <script>
+        // Simple script for interactivity (e.g., alert on CTA click)
+        document.querySelector('.cta-button').addEventListener('click', function() {
+            alert('Thank you for your interest in MR!');
+        });
+    </script>
+</body>
+</html>
